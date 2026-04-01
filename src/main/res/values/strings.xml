@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ANAMARIE_tip</string>
+    <string name="cost_of_service">Cost of Service</string>
+
+    <string name="service_tip">service tip</string>
+    <string name="tip_calculatorv2">tip calculatorv2</string>
+    <string name="_1">1%</string>
+    <string name="calculate_tip">calculate tip</string>
+
+</resources>

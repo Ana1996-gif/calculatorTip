@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+xmlns:tools="http://schemas.android.com/tools"
+android:id="@+id/main"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+tools:context=".MainActivity">
+
+<TextView
+    android:id="@+id/TextView"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="50dp"
+    android:text="@string/tip_calculatorv2"
+    android:textSize="25sp"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintTop_toTopOf="parent" />
+
+<TextView
+    android:id="@+id/LabelForCostService"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="10dp"
+    android:text="@string/cost_of_service"
+    android:labelFor="@+id/costOfService"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintTop_toBottomOf="@+id/TextView" />
+
+    <TextView
+        android:id="@+id/labelTip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/service_tip"
+        android:labelFor="@+id/tipAmount"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/button_tip" />
+
+    <EditText
+        android:id="@+id/costOfService"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="0.00"
+        android:inputType="numberDecimal"
+        android:textAlignment="textEnd"
+        android:textSize="20sp"
+        android:padding="12dp"
+        android:imeOptions="actionDone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/LabelForCostService" />
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="@string/_1"
+    android:layout_marginStart="8dp"
+    app:layout_constraintStart_toStartOf="@id/tip_seeker"
+    app:layout_constraintBottom_toTopOf="@+id/tip_seeker"/>
+
+<TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="10%"
+    android:layout_marginStart="8dp"
+    app:layout_constraintEnd_toEndOf="@id/tip_seeker"
+    app:layout_constraintBottom_toTopOf="@+id/tip_seeker"/>
+
+<SeekBar
+    android:id="@+id/tip_seeker"
+    android:layout_width="match_parent"
+    android:layout_height="10dp"
+    app:layout_constraintBottom_toTopOf="@id/button_tip"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintTop_toBottomOf="@+id/costOfService"/>
+
+<Button
+    android:id="@+id/button_tip"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:text="@string/calculate_tip"
+    android:onClick="calculateTip"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintTop_toBottomOf="@+id/tip_seeker"
+    app:layout_constraintBottom_toTopOf="@+id/labelTip"
+    tools:ignore="OnClick" />
+
+    <TextView
+        android:id="@+id/tipAmount"
+        android:layout_width="75dp"
+        android:layout_height="58dp"
+        android:layout_marginTop="4dp"
+        android:hint="0.00"
+        android:padding="8dp"
+        android:textAlignment="center"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.971"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/labelTip" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
